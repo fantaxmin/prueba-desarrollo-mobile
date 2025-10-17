@@ -106,7 +106,7 @@ fun MyLittleAppTheme(
 ) {
   val colorScheme = when {
       darkTheme -> darkScheme
-      else -> lightScheme
+      else -> darkScheme //lightScheme
   }
 
   MaterialTheme(
