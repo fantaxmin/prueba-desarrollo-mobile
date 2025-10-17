@@ -1,0 +1,15 @@
+# Ignore general system files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# Ignore files for backend directory
+/backend/node_modules/
+/backend/.env
+/backend/npm-debug.log
+
+# Ignore files for frontend directory
+*.apk
+*aab
+local.properties
